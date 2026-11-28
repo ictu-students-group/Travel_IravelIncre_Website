@@ -1,0 +1,142 @@
+name: Epic
+description: Large body of work broken down into multiple Features, Use Cases, or User Stories
+title: "[EPIC] "
+labels: ["type:epic"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Hướng dẫn
+        Điền đầy đủ các thông tin tổng quan để khởi tạo, theo dõi phạm vi, mục tiêu kinh doanh và tiến độ triển khai của Epic.
+
+  - type: input
+    id: epic-id
+    attributes:
+      label: Epic ID
+      description: "Mã định danh duy nhất của Epic (VD: EPIC-01)"
+      placeholder: "EPIC-01"
+    validations:
+      required: true
+
+  - type: textarea
+    id: origin-trace-from
+    attributes:
+      label: Origin (Trace From - Business Need / OKR)
+      description: "Liên kết đến mục tiêu chiến lược, OKR hoặc yêu cầu nghiệp vụ cấp cao (VD: #05 - OKR Q4)"
+      placeholder: "#05 (Mục tiêu nâng cao trải nghiệm thanh toán)"
+
+  - type: textarea
+    id: business-goal
+    attributes:
+      label: Business Goal & Value Proposition
+      description: "Mục tiêu kinh doanh cốt lõi, giá trị mang lại cho người dùng/khách hàng và lý do triển khai (Rationale)"
+      placeholder: |
+        - Giúp người dùng hoàn tất giao dịch nhanh hơn 40%
+        - Tăng tỷ lệ chuyển đổi (Conversion Rate) trên thiết bị di động
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope (In-Scope & Out-of-Scope)
+      description: "Phạm vi công việc bao gồm và không bao gồm trong Epic này để kiểm soát Scope Creep"
+      placeholder: |
+        **In-Scope:**
+        - Thanh toán qua ví điện tử và thẻ nội địa
+        - Lưu thông tin thẻ cho lần thanh toán sau
+
+        **Out-of-Scope:**
+        - Thanh toán trả góp qua thẻ tín dụng (dự kiến ở Phase 2)
+    validations:
+      required: true
+
+  - type: textarea
+    id: success-metrics
+    attributes:
+      label: Success Metrics / KPIs & Acceptance Criteria
+      description: "Các chỉ số đo lường thành công hoặc tiêu chí nghiệm thu tổng thể ở cấp độ Epic"
+      placeholder: |
+        - Tỷ lệ thanh toán thành công đạt >= 99.5%
+        - Thời gian xử lý trung bình dưới 3 giây
+    validations:
+      required: true
+
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      description: "Trạng thái hiện tại trong vòng đời quản lý Epic"
+      options:
+        - Proposed
+        - Discovery / Refining
+        - Approved
+        - In Progress
+        - Completed
+        - On Hold
+        - Cancelled
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: "Mức độ ưu tiên chiến lược của Epic (MoSCoW)"
+      options:
+        - Must
+        - Should
+        - Could
+        - Won't
+    validations:
+      required: true
+
+  - type: dropdown
+    id: complexity
+    attributes:
+      label: Estimated Size / Complexity
+      description: "Ước lượng quy mô tổng thể (T-Shirt Sizing)"
+      options:
+        - S (Small - 1 Sprint)
+        - M (Medium - 2-3 Sprints)
+        - L (Large - 1 Quarter)
+        - XL (Extra Large - > 1 Quarter)
+
+  - type: textarea
+    id: dependencies-risks
+    attributes:
+      label: Dependencies & Risks
+      description: "Các phụ thuộc kỹ thuật/nghiệp vụ với hệ thống khác và rủi ro tiềm ẩn"
+      placeholder: |
+        - Phụ thuộc API cổng thanh toán bên thứ 3
+        - Rủi ro về bảo mật dữ liệu thẻ (cần tuân thủ chuẩn PCI-DSS)
+
+  - type: input
+    id: target-release
+    attributes:
+      label: Target Version / Release
+      description: "Phiên bản phát hành hoặc cột mốc (Milestone) dự kiến bàn giao"
+      placeholder: "v2.0.0 - Q4 Release"
+
+  - type: input
+    id: planned-timeline
+    attributes:
+      label: Planned Timeline / Iterations
+      description: "Khoảng thời gian hoặc chuỗi Sprint dự kiến triển khai"
+      placeholder: "Sprint 1 - Sprint 4"
+
+  - type: input
+    id: actual-timeline
+    attributes:
+      label: Actual Timeline / Iterations
+      description: "Khoảng thời gian hoặc chuỗi Sprint thực tế hoàn thành"
+      placeholder: "Sprint 1 - Sprint 5"
+
+  - type: textarea
+    id: child-issues
+    attributes:
+      label: Trace To (Child Features / Use Cases / User Stories)
+      description: "Danh sách liên kết đến các hạng mục con được phân rã từ Epic này (VD: #10, #11, #12)"
+      placeholder: |
+        - [ ] #10 - Feature: Thanh toán qua ví điện tử
+        - [ ] #11 - Feature: Quản lý thẻ đã lưu
