@@ -1,0 +1,147 @@
+name: Business Requirement
+description: High-level business need, objective, or regulatory requirement driving product development
+title: "[BR] "
+labels: ["type:business-requirement", "ba"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Hướng dẫn
+        Điền đầy đủ thông tin để ghi nhận, thẩm định và truy xuất nguồn gốc cho Yêu cầu nghiệp vụ (Business Requirement).
+
+  - type: input
+    id: br-id
+    attributes:
+      label: Business Requirement ID
+      description: "Mã định danh duy nhất của Yêu cầu nghiệp vụ (VD: BR-01)"
+      placeholder: "BR-01"
+    validations:
+      required: true
+
+  - type: input
+    id: stakeholder
+    attributes:
+      label: Stakeholder / Requester
+      description: "Cá nhân, phòng ban hoặc nhóm người dùng đề xuất và chịu trách nhiệm phê duyệt yêu cầu này"
+      placeholder: "Phòng Vận hành / Product Owner"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: br-category
+    attributes:
+      label: Requirement Category
+      description: "Phân loại nguồn gốc hoặc tính chất của yêu cầu nghiệp vụ"
+      options:
+        - Strategic / Business Growth
+        - Operational Efficiency
+        - Regulatory / Legal Compliance
+        - Customer Experience (CX)
+        - Cost Reduction
+        - Security & Risk Mitigation
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem-statement
+    attributes:
+      label: Problem Statement / Current Pain Point
+      description: "Mô tả vấn đề hiện tại của doanh nghiệp/người dùng và lý do cần giải quyết (Rationale)"
+      placeholder: "Quy trình đối soát thủ công hiện mất 4 giờ/ngày và dễ phát sinh sai sót số liệu..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: business-objective
+    attributes:
+      label: Business Objective & Expected Value
+      description: "Mục tiêu kinh doanh cụ thể và giá trị định lượng/định tính mong muốn đạt được"
+      placeholder: |
+        - Tự động hóa 90% quy trình đối soát giao dịch
+        - Giảm thời gian xử lý xuống dưới 15 phút/ngày
+    validations:
+      required: true
+
+  - type: textarea
+    id: business-rules
+    attributes:
+      label: Key Business Rules & Constraints
+      description: "Các quy tắc nghiệp vụ cốt lõi, chính sách nội bộ hoặc ràng buộc pháp lý bắt buộc tuân thủ"
+      placeholder: |
+        - Mọi giao dịch trên 50.000.000 VNĐ phải được phê duyệt 2 cấp
+        - Tuân thủ quy định lưu trữ dữ liệu tài chính tối thiểu 5 năm
+    validations:
+      required: true
+
+  - type: textarea
+    id: success-criteria
+    attributes:
+      label: Success Metrics / Acceptance Criteria
+      description: "Tiêu chí hoặc chỉ số KPI để đánh giá yêu cầu nghiệp vụ đã được đáp ứng thành công"
+      placeholder: |
+        - Tỷ lệ sai lệch đối soát = 0%
+        - Hoàn thành báo cáo trước 9:00 sáng hàng ngày
+    validations:
+      required: true
+
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      description: "Trạng thái hiện tại trong vòng đời quản lý Business Requirement"
+      options:
+        - Proposed
+        - Under Analysis
+        - Approved
+        - In Progress
+        - Realized / Validated
+        - Rejected / Deferred
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: "Mức độ ưu tiên kinh doanh (MoSCoW)"
+      options:
+        - Must
+        - Should
+        - Could
+        - Won't
+    validations:
+      required: true
+
+  - type: dropdown
+    id: business-impact
+    attributes:
+      label: Business Impact / Value
+      description: "Mức độ tác động tới doanh thu, chi phí, vận hành hoặc tuân thủ pháp lý"
+      options:
+        - Critical (Bắt buộc / Pháp lý)
+        - High (Tác động lớn)
+        - Medium (Cải thiện đáng kể)
+        - Low (Tiện ích bổ sung)
+
+  - type: textarea
+    id: origin-trace-from
+    attributes:
+      label: Origin (Trace From - Strategy / OKR / Policy)
+      description: "Liên kết đến văn bản chính sách, OKR công ty hoặc tài liệu khảo sát gốc (nếu có)"
+      placeholder: "OKR Q4-2026 / Thông tư số 12/2026..."
+
+  - type: input
+    id: target-release
+    attributes:
+      label: Target Version / Milestone
+      description: "Phiên bản sản phẩm hoặc giai đoạn (Phase) dự kiến đáp ứng yêu cầu"
+      placeholder: "v1.0.0 / Phase 1"
+
+  - type: textarea
+    id: trace-to
+    attributes:
+      label: Trace To (Epics / Product Features / Use Cases)
+      description: "Liên kết xuôi tới các Epic, Product Feature hoặc Use Case được phân rã để hiện thực hóa BR này (VD: #01, #12)"
+      placeholder: |
+        - Epic: #01 - Hệ thống đối soát tự động
+        - Feature: #12 - Xuất báo cáo đối soát ngày
