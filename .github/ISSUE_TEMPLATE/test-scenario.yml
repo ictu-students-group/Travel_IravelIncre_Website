@@ -1,0 +1,171 @@
+name: Test Scenario
+description: Test scenario derived from a Use Case Specification
+title: "[SCENARIO] "
+labels: ["type:test-scenario", "qa"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Hướng dẫn
+        Điền đầy đủ thông tin để quản lý kịch bản kiểm thử (Test Scenario) được thiết kế từ Use Case Specification.
+
+  - type: input
+    id: scenario-id
+    attributes:
+      label: Scenario ID
+      description: "Mã định danh duy nhất của kịch bản kiểm thử (VD: SC-UC01-01)"
+      placeholder: "SC-UC01-01"
+    validations:
+      required: true
+
+  - type: textarea
+    id: origin-trace-from
+    attributes:
+      label: Origin (Trace From - Use Case)
+      description: "Liên kết đến Use Case Specification hoặc Feature gốc (VD: #12, UC-01 - Đăng nhập hệ thống)"
+      placeholder: "#12 (UC-01: Tên Use Case)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: flow-type
+    attributes:
+      label: Flow Type
+      description: "Phân loại luồng nghiệp vụ từ Use Case Specification"
+      options:
+        - Basic Flow (Main Success Scenario)
+        - Alternative Flow
+        - Exception Flow
+        - Business Rule Validation
+        - Boundary / Edge Case
+    validations:
+      required: true
+
+  - type: textarea
+    id: scenario-description
+    attributes:
+      label: Scenario Description & Objective
+      description: "Mô tả tóm tắt mục tiêu và phạm vi kiểm thử của kịch bản này"
+      placeholder: "Kiểm tra hệ thống xử lý khi người dùng nhập đúng thông tin..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: preconditions
+    attributes:
+      label: Preconditions
+      description: "Các điều kiện tiên quyết cần đáp ứng trước khi thực thi kịch bản (trạng thái hệ thống, quyền hạn, cấu hình...)"
+      placeholder: |
+        - Tài khoản người dùng đã được kích hoạt
+        - Hệ thống đang ở màn hình Đăng nhập
+    validations:
+      required: true
+
+  - type: textarea
+    id: test-data
+    attributes:
+      label: Test Data Requirements
+      description: "Dữ liệu đầu vào hoặc bộ dữ liệu mẫu cần chuẩn bị cho kịch bản"
+      placeholder: |
+        - Username hợp lệ: user_test01
+        - Password hợp lệ: Pass@1234
+
+  - type: textarea
+    id: execution-steps
+    attributes:
+      label: High-Level Execution Steps
+      description: "Các bước tương tác chính tương ứng với luồng trong Use Case"
+      placeholder: |
+        1. Truy cập trang đăng nhập
+        2. Nhập Username và Password hợp lệ
+        3. Nhấn nút "Đăng nhập"
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-outcome
+    attributes:
+      label: Expected Outcome & Postconditions
+      description: "Kết quả mong đợi và trạng thái của hệ thống sau khi kết thúc kịch bản"
+      placeholder: |
+        - Hệ thống chuyển hướng đến trang Dashboard
+        - Session đăng nhập được khởi tạo thành công
+    validations:
+      required: true
+
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      description: "Trạng thái hiện tại trong vòng đời quản lý Test Scenario"
+      options:
+        - Draft
+        - In Review
+        - Approved
+        - Automated
+        - Deprecated
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: "Mức độ ưu tiên dựa trên rủi ro nghiệp vụ và tần suất sử dụng (MoSCoW)"
+      options:
+        - Must
+        - Should
+        - Could
+        - Won't
+    validations:
+      required: true
+
+  - type: dropdown
+    id: complexity
+    attributes:
+      label: Complexity / Difficulty
+      description: "Mức độ phức tạp khi thiết kế, chuẩn bị dữ liệu và thực thi"
+      options:
+        - Low
+        - Medium
+        - High
+
+  - type: dropdown
+    id: execution-type
+    attributes:
+      label: Execution Type
+      description: "Phương thức thực thi kiểm thử dự kiến"
+      options:
+        - Manual
+        - Automated
+        - Hybrid (Manual & Automated)
+
+  - type: input
+    id: target-version
+    attributes:
+      label: Target Version / Release
+      description: "Phiên bản phần mềm áp dụng kịch bản này"
+      placeholder: "v1.0.0"
+
+  - type: input
+    id: planned-iteration
+    attributes:
+      label: Planned Iteration / Sprint
+      description: "Sprint/Iteration dự kiến thiết kế hoặc thực thi"
+      placeholder: "Sprint 3"
+
+  - type: input
+    id: actual-iteration
+    attributes:
+      label: Actual Iteration / Sprint
+      description: "Sprint/Iteration thực tế hoàn thành"
+      placeholder: "Sprint 3"
+
+  - type: textarea
+    id: trace-to
+    attributes:
+      label: Trace To (Test Cases & Defects)
+      description: "Liên kết đến các Test Cases chi tiết (TC-ID) hoặc các Bug/Defect phát sinh (VD: #45, #48)"
+      placeholder: |
+        - Test Cases: TC-01, TC-02
+        - Defects: #45
