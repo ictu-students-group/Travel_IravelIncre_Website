@@ -1,0 +1,199 @@
+
+name: Test Case
+description: Detailed test case derived from a Test Scenario
+title: "[TC] "
+labels: ["type:test-case", "qa"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Hướng dẫn
+        Điền đầy đủ các thông tin chi tiết để thiết kế, thực thi và theo dõi kết quả của Test Case.
+
+  - type: input
+    id: test-case-id
+    attributes:
+      label: Test Case ID
+      description: "Mã định danh duy nhất của Test Case (VD: TC-UC01-01-01)"
+      placeholder: "TC-UC01-01-01"
+    validations:
+      required: true
+
+  - type: textarea
+    id: origin-trace-from
+    attributes:
+      label: Origin (Trace From - Test Scenario)
+      description: "Liên kết ngược về Test Scenario hoặc Use Case gốc (VD: #25 - SC-UC01-01)"
+      placeholder: "#25 (SC-UC01-01)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: test-type
+    attributes:
+      label: Test Type
+      description: "Phân loại kỹ thuật và mục tiêu kiểm thử của Test Case"
+      options:
+        - Functional (Positive)
+        - Functional (Negative)
+        - Boundary Value Analysis
+        - Equivalence Partitioning
+        - UI / UX
+        - Security / Authorization
+        - Performance / Load
+        - Integration / API
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: Test Objective / Summary
+      description: "Mô tả ngắn gọn điều kiện cụ thể hoặc chức năng mà Test Case này xác minh"
+      placeholder: "Xác minh hệ thống thông báo lỗi chính xác khi người dùng nhập mật khẩu sai định dạng"
+    validations:
+      required: true
+
+  - type: textarea
+    id: preconditions
+    attributes:
+      label: Preconditions
+      description: "Trạng thái hệ thống, quyền truy cập hoặc cấu hình bắt buộc trước khi chạy Test Case"
+      placeholder: |
+        - Trình duyệt đã xóa cache/cookies
+        - Hệ thống đang ở màn hình Đăng nhập (/login)
+    validations:
+      required: true
+
+  - type: textarea
+    id: test-data
+    attributes:
+      label: Test Data
+      description: "Giá trị dữ liệu đầu vào cụ thể cho từng trường (Input Data)"
+      placeholder: |
+        - Username: "user_test01"
+        - Password: "123" (ngắn hơn độ dài tối thiểu 8 ký tự)
+    validations:
+      required: true
+
+  - type: textarea
+    id: test-steps
+    attributes:
+      label: Test Steps & Step Expected Results
+      description: "Chi tiết từng bước thao tác (Action) và kết quả mong đợi tương ứng ngay tại bước đó"
+      placeholder: |
+        1. Nhập "user_test01" vào ô Username -> Ô Username hiển thị giá trị đã nhập.
+        2. Nhập "123" vào ô Password -> Ký tự được che dạng dấu chấm (masked).
+        3. Nhấn nút "Đăng nhập" -> Hệ thống không chuyển trang, hiển thị thông báo lỗi bên dưới ô Password.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-result
+    attributes:
+      label: Overall Expected Result & Postconditions
+      description: "Kết quả tổng thể mong đợi sau khi hoàn tất toàn bộ các bước và trạng thái dữ liệu hệ thống"
+      placeholder: |
+        - Hiển thị thông báo lỗi: "Mật khẩu phải có ít nhất 8 ký tự"
+        - Không có session đăng nhập nào được tạo trong Database
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual-result
+    attributes:
+      label: Actual Result
+      description: "Ghi nhận kết quả thực tế quan sát được trong lần chạy kiểm thử gần nhất"
+      placeholder: "Hệ thống hiển thị đúng thông báo lỗi như mong đợi."
+
+  - type: dropdown
+    id: execution-status
+    attributes:
+      label: Execution Status
+      description: "Kết quả thực thi hiện tại của Test Case"
+      options:
+        - Not Run
+        - Passed
+        - Failed
+        - Blocked
+        - Skipped
+    validations:
+      required: true
+
+  - type: dropdown
+    id: design-status
+    attributes:
+      label: Design Status
+      description: "Trạng thái phê duyệt thiết kế của Test Case"
+      options:
+        - Draft
+        - In Review
+        - Approved
+        - Deprecated
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: "Mức độ ưu tiên thực thi của Test Case (MoSCoW)"
+      options:
+        - Must
+        - Should
+        - Could
+        - Won't
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Impact / Severity
+      description: "Mức độ nghiêm trọng đối với hệ thống nếu Test Case này bị Failed"
+      options:
+        - Critical
+        - Major
+        - Minor
+        - Trivial
+
+  - type: dropdown
+    id: automation-status
+    attributes:
+      label: Automation Status
+      description: "Trạng thái tự động hóa của Test Case"
+      options:
+        - Manual Only
+        - Candidate for Automation
+        - Automated
+        - Needs Maintenance
+
+  - type: input
+    id: environment
+    attributes:
+      label: Test Environment & Build Version
+      description: "Môi trường và phiên bản build thực thi kiểm thử"
+      placeholder: "Staging - v1.0.2 (Chrome 130 / Windows 11)"
+
+  - type: input
+    id: planned-iteration
+    attributes:
+      label: Planned Iteration / Sprint
+      description: "Sprint/Iteration dự kiến thực thi"
+      placeholder: "Sprint 3"
+
+  - type: input
+    id: actual-iteration
+    attributes:
+      label: Actual Iteration / Sprint
+      description: "Sprint/Iteration thực tế hoàn thành"
+      placeholder: "Sprint 3"
+
+  - type: textarea
+    id: trace-to-defects
+    attributes:
+      label: Trace To (Defects / Evidence)
+      description: "Liên kết đến các Bug/Defect phát sinh khi Failed (VD: #45) và link log/ảnh chụp màn hình bằng chứng"
+      placeholder: |
+        - Defect: #45
+        - Evidence: [Link ảnh/video]
