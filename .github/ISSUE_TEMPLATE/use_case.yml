@@ -1,6 +1,7 @@
 name: Use Case
 description: Functional behavior of the system (Use Case specification)
 title: "[UC-XXX] <Use Case Name>"
+type: "Use Case"
 labels:
   - type:use-case
 
