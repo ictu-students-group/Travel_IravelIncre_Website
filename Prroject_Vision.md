@@ -65,13 +65,7 @@
 11. [Appendix 1 - Feature Attributes](#11-appendix-1---feature-attributes)
 ```[cite: 1]
 
----
 
-**Mẹo nhỏ khi sử dụng:**
-- Mình đã đồng bộ lại số thứ tự các mục con của phần **3** (`3.5`, `3.6`) và phần **9** (`9.1`, `9.2`, `9.3`) cho khớp 100% với nội dung thực tế trong tài liệu (trong bản gốc `.doc`, mục lục bị lệch số so với nội dung bên dưới).
-- Nếu bạn dùng các trình đọc Markdown khác (như Obsidian hoặc Notion), cú pháp `#ten-tieu-de` này vẫn hoạt động tốt trên GitHub, GitLab, VS Code, Typora và hầu hết các nền tảng web. Nếu bạn muốn xuất lại **toàn bộ tài liệu** kèm sẵn mục lục liên kết này để copy một lần thì báo mình nhé!
-
----
 
 # Vision
 
