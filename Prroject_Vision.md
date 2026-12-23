@@ -26,46 +26,45 @@
 
 ## Table of Contents
 
-1. [Introduction](#1-introduction)
+1. [1. Introduction](#1-introduction)
    - [1.1 Purpose](#11-purpose)
    - [1.2 Scope](#12-scope)
    - [1.3 Definitions, Acronyms and Abbreviations](#13-definitions-acronyms-and-abbreviations)
    - [1.4 References](#14-references)
    - [1.5 Overview](#15-overview)
-2. [Positioning](#2-positioning)
+2. [2. Positioning](#2-positioning)
    - [2.1 Business Opportunity](#21-business-opportunity)
    - [2.2 Problem Statement](#22-problem-statement)
    - [2.3 Product Position Statement](#23-product-position-statement)
-3. [Stakeholder and User Descriptions](#3-stakeholder-and-user-descriptions)
+3. [3. Stakeholder and User Descriptions](#3-stakeholder-and-user-descriptions)
    - [3.1 Market Demographics](#31-market-demographics)
    - [3.2 Stakeholder Summary](#32-stakeholder-summary)
    - [3.3 User Summary](#33-user-summary)
    - [3.4 User environment](#34-user-environment)
    - [3.5 Key Stakeholder/User Needs](#35-key-stakeholderuser-needs)
    - [3.6 Alternatives and Competition](#36-alternatives-and-competition)
-4. [Product Overview](#4-product-overview)
+4. [4. Product Overview](#4-product-overview)
    - [4.1 Product Perspective](#41-product-perspective)
    - [4.2 Summary of Capabilities](#42-summary-of-capabilities)
    - [4.3 Assumptions and Dependencies](#43-assumptions-and-dependencies)
    - [4.4 Cost and Pricing](#44-cost-and-pricing)
    - [4.5 Licensing and Installation](#45-licensing-and-installation)
-5. [Product Features](#5-product-features)
-6. [Constraints](#6-constraints)
-7. [Quality Ranges](#7-quality-ranges)
-8. [Precedence and Priority](#8-precedence-and-priority)
-9. [Other Product Requirements](#9-other-product-requirements)
+5. [5. Product Features](#5-product-features)
+6. [6. Constraints](#6-constraints)
+7. [7. Quality Ranges](#7-quality-ranges)
+8. [8. Precedence and Priority](#8-precedence-and-priority)
+9. [9. Other Product Requirements](#9-other-product-requirements)
    - [9.1 System Requirements](#91-system-requirements)
    - [9.2 Performance Requirements](#92-performance-requirements)
    - [9.3 Environmental Requirements](#93-environmental-requirements)
-10. [Documentation Requirements](#10-documentation-requirements)
+10. [10. Documentation Requirements](#10-documentation-requirements)
     - [10.1 User Manual](#101-user-manual)
     - [10.2 Online Help](#102-online-help)
     - [10.3 Installation Guides, Configuration, Read Me File](#103-installation-guides-configuration-read-me-file)
     - [10.4 Labeling and Packaging](#104-labeling-and-packaging)
-11. [Appendix 1 - Feature Attributes](#11-appendix-1---feature-attributes)
+11. [11. Appendix 1 - Feature Attributes](#11-appendix-1---feature-attributes)
 
-
-
+---
 
 # Vision
 
@@ -165,6 +164,9 @@ This section provides a high level view of the product capabilities, interfaces 
 The website is a totally self-contained product and platform-independent. It will be available through the browser of end-users. However, it needs to interface with the Airline Reservation System, Car Rental System and the Hotel Reservation System.
 
 The following figure shows a context model of website.
+
+![The context model of the online travel agency](output_1091a3_1.png)
+
 *Figure 1: The context model of the online travel agency.*
 
 ### 4.2 Summary of Capabilities
