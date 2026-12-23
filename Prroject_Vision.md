@@ -63,7 +63,7 @@
     - [10.3 Installation Guides, Configuration, Read Me File](#103-installation-guides-configuration-read-me-file)
     - [10.4 Labeling and Packaging](#104-labeling-and-packaging)
 11. [Appendix 1 - Feature Attributes](#11-appendix-1---feature-attributes)
-```[cite: 1]
+
 
 
 
