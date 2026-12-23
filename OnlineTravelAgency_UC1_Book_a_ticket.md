@@ -150,54 +150,14 @@
 ---
 
 ## 7. Context diagram
+![The context model of the online travel agency](fig2.1.png)
 
-```mermaid
-flowchart LR
-    User([User]) --> UC((Book a flight))
-    UC --> ARS([Airline Reservation System])
-flowchart TD
-    Start(( )) --> EnterURL([Enter URL])
-    EnterURL --> Home([System shows home page])
-    Home --> Search([Enter flight data search flights])
-    Search --> D1{Include nearby airports?}
-    
-    D1 -- Yes --> AirportPage([System displays airport page])
-    AirportPage --> SelectAirports([Select airports])
-    SelectAirports --> Outbound([System displays outbound flights])
-    D1 -- No --> Outbound
-    
-    Outbound --> D2{Do you want to change sort criteria?}
-    D2 -- yes --> ChangeSort([Change search criteria])
-    ChangeSort --> Outbound
-    D2 -- No --> SelectFlight([Select a flight])
-    
-    SelectFlight --> ReturnFlights([System displays return flights])
-    ReturnFlights --> SelectReturn([Select return flight])
-    SelectReturn --> Details([System displays detail of the flight])
-    
-    Details --> D3{Do you want to save itinerary and exit?}
-    D3 -- Yes --> SaveItin([Save itinerary])
-    SaveItin --> End(( ))
-    
-    D3 -- No --> D4{Do you want to change return flight?}
-    D4 -- Yes --> SelectReturn
-    D4 -- No --> D5{Change outbound flight?}
-    D5 -- Yes --> SelectFlight
-    D5 -- No --> Confirm([Confirm the flight])
-    
-    Confirm --> D6{Are you a new user?}
-    D6 -- Yes --> Register([Register])
-    Register --> D7{Is ID available?}
-    D7 -- No --> Register
-    D7 -- Yes --> ProvideInfo([Provide passenger information])
-    
-    D6 -- No --> Login([Login])
-    Login --> D8{Is password correct?}
-    D8 -- No --> Login
-    D8 -- Yes --> ProvideInfo
-    
-    ProvideInfo --> Seats([System displays available seats])
-    Seats --> SelectSeats([Select seats])
-    SelectSeats --> Billing([Enter billing information])
-    Billing --> ConfirmNum([System provides confirm number and sent to traveller's email])
-    ConfirmNum --> End
+## 8.	Activity diagram
+![The context model of the online travel agency](fig2.2.png)
+
+## 9.	State machine diagrams
+Node
+
+## 10.	Scenarios
+Scenarios Selected for Testing in the Book a FlightUse Case is shown in the table below:
+![The context model of the online travel agency](fig2.3.png)
