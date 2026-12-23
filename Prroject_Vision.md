@@ -26,61 +26,50 @@
 
 ## Table of Contents
 
-1. Introduction — 3
-   - 1.1 Purpose — 3
-   - 1.2 Scope — 3
-   - 1.3 Definitions, Acronyms and Abbreviations — 3
-   - 1.4 References — 3
-   - 1.5 Overview — 3
-2. Positioning — 3
-   - 2.1 Business Opportunity — 3
-   - 2.2 Problem Statement — 3
-   - 2.3 Product Position Statement — 3
-3. Stakeholder and User Descriptions — 3
-   - 3.1 Market Demographics — 3
-   - 3.2 Stakeholder Summary — 3
-   - 3.3 User Summary — 3
-   - 3.4 User environment — 3
-   - 3.5 Stakeholder Profiles — 3
-     - 3.5.1 `<Stakeholder Name>` — 3
-   - 3.6 User Profiles — 3
-     - 3.6.1 `<User Name>` — 3
-   - 3.7 Key Stakeholder / User Needs — 3
-   - 3.8 Alternatives and Competition — 3
-     - 3.8.1 `<aCompetitor>` — 3
-     - 3.8.2 `<anotherCompetitor>` — 3
-4. Product Overview — 3
-   - 4.1 Product Perspective — 3
-   - 4.2 Summary of Capabilities — 3
-   - 4.3 Assumptions and Dependencies — 3
-   - 4.4 Cost and Pricing — 3
-   - 4.5 Licensing and Installation — 3
-5. Product Features — 3
-   - 5.1 `<aFeature>` — 3
-   - 5.2 `<anotherFeature>` — 3
-6. Constraints — 3
-7. Quality Ranges — 3
-8. Precedence and Priority — 3
-9. Other Product Requirements — 3
-   - 9.1 Applicable Standards — 3
-   - 9.2 System Requirements — 3
-   - 9.3 Performance Requirements — 3
-   - 9.4 Environmental Requirements — 3
-10. Documentation Requirements — 3
-    - 10.1 User Manual — 3
-    - 10.2 Online Help — 3
-    - 10.3 Installation Guides, Configuration, Read Me File — 3
-    - 10.4 Labeling and Packaging — 3
-11. Appendix 1 - Feature Attributes — 3
-    - 11.1 Status — 3
-    - 11.2 Benefit — 3
-    - 11.3 Effort — 3
-    - 11.4 Risk — 3
-    - 11.5 Stability — 3
-    - 11.6 Target Release — 3
-    - 11.7 Assigned To — 3
-    - 11.8 Reason — 3
-12. — 3
+1. [Introduction](#1-introduction)
+   - [1.1 Purpose](#11-purpose)
+   - [1.2 Scope](#12-scope)
+   - [1.3 Definitions, Acronyms and Abbreviations](#13-definitions-acronyms-and-abbreviations)
+   - [1.4 References](#14-references)
+   - [1.5 Overview](#15-overview)
+2. [Positioning](#2-positioning)
+   - [2.1 Business Opportunity](#21-business-opportunity)
+   - [2.2 Problem Statement](#22-problem-statement)
+   - [2.3 Product Position Statement](#23-product-position-statement)
+3. [Stakeholder and User Descriptions](#3-stakeholder-and-user-descriptions)
+   - [3.1 Market Demographics](#31-market-demographics)
+   - [3.2 Stakeholder Summary](#32-stakeholder-summary)
+   - [3.3 User Summary](#33-user-summary)
+   - [3.4 User environment](#34-user-environment)
+   - [3.5 Key Stakeholder/User Needs](#35-key-stakeholderuser-needs)
+   - [3.6 Alternatives and Competition](#36-alternatives-and-competition)
+4. [Product Overview](#4-product-overview)
+   - [4.1 Product Perspective](#41-product-perspective)
+   - [4.2 Summary of Capabilities](#42-summary-of-capabilities)
+   - [4.3 Assumptions and Dependencies](#43-assumptions-and-dependencies)
+   - [4.4 Cost and Pricing](#44-cost-and-pricing)
+   - [4.5 Licensing and Installation](#45-licensing-and-installation)
+5. [Product Features](#5-product-features)
+6. [Constraints](#6-constraints)
+7. [Quality Ranges](#7-quality-ranges)
+8. [Precedence and Priority](#8-precedence-and-priority)
+9. [Other Product Requirements](#9-other-product-requirements)
+   - [9.1 System Requirements](#91-system-requirements)
+   - [9.2 Performance Requirements](#92-performance-requirements)
+   - [9.3 Environmental Requirements](#93-environmental-requirements)
+10. [Documentation Requirements](#10-documentation-requirements)
+    - [10.1 User Manual](#101-user-manual)
+    - [10.2 Online Help](#102-online-help)
+    - [10.3 Installation Guides, Configuration, Read Me File](#103-installation-guides-configuration-read-me-file)
+    - [10.4 Labeling and Packaging](#104-labeling-and-packaging)
+11. [Appendix 1 - Feature Attributes](#11-appendix-1---feature-attributes)
+```[cite: 1]
+
+---
+
+**Mẹo nhỏ khi sử dụng:**
+- Mình đã đồng bộ lại số thứ tự các mục con của phần **3** (`3.5`, `3.6`) và phần **9** (`9.1`, `9.2`, `9.3`) cho khớp 100% với nội dung thực tế trong tài liệu (trong bản gốc `.doc`, mục lục bị lệch số so với nội dung bên dưới).
+- Nếu bạn dùng các trình đọc Markdown khác (như Obsidian hoặc Notion), cú pháp `#ten-tieu-de` này vẫn hoạt động tốt trên GitHub, GitLab, VS Code, Typora và hầu hết các nền tảng web. Nếu bạn muốn xuất lại **toàn bộ tài liệu** kèm sẵn mục lục liên kết này để copy một lần thì báo mình nhé!
 
 ---
 
